@@ -1,0 +1,6 @@
+usuario,password,resultado_esperado
+,,campos_vacios
+standard_user,secret_sauce,exitoso
+standard_user,1234,clave_incorrecta
+locked_out_user,secret_sauce,usuario_bloqueado
+1223,secret_sauce,usuario_inexistente
