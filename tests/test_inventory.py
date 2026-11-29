@@ -33,3 +33,12 @@ def test_inventory_page_product_details(driver):
         price = inventory_page.get_item_price(product)
         assert name != "", f"ERROR: El producto {product} no tiene nombre"
         assert price != "", f"ERROR: El producto {product} no tiene precio"
+
+
+#valida que al hacer click en Add to carrito, el boton cambie a Remove
+def test_add_to_cart_button_changes(driver):
+    inventory_page = InventoryPage(driver)
+    
+    inventory_page.add_first_item_to_cart()
+    text = inventory_page.get_text_boton_add_to_cart()
+    assert text == "Remove", "ERROR: El boton no cambio a Remove"

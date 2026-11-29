@@ -22,3 +22,16 @@ class InventoryPage:
         first_item = self.get_inventory_items()[0]
         add_to_cart_button = first_item.find_element(By.CLASS_NAME, "btn_inventory")
         add_to_cart_button.click()
+
+    def get_text_boton_add_to_cart(self):
+        first_item = self.get_inventory_items()[0]
+        return first_item.find_element(By.CLASS_NAME, "btn_inventory").text
+
+    def add_product_to_cart_by_index(self, index):
+        item = self.get_inventory_items()[index]
+        add_to_cart_button = item.find_element(By.CLASS_NAME, "btn_inventory")
+        add_to_cart_button.click()
+
+    def get_cart_badge_count(self):
+        cart_badge = self.driver.find_element(By.CLASS_NAME, "shopping_cart_badge")
+        return int(cart_badge.text) if cart_badge else 0
