@@ -1,0 +1,27 @@
+17:09:15 INFO talentolab – Inicianado la peticion GET
+17:10:59 INFO talentolab – Iniciando la peticion GET
+17:10:59 INFO talentolab – Validando que el id sea 1
+17:10:59 INFO talentolab – Validando que el title exista
+17:10:59 INFO talentolab – Validando que el body exista
+17:10:59 INFO talentolab – Finalizando la peticion GET
+17:16:28 INFO talentolab – Iniciando la peticion GET
+17:16:28 INFO talentolab – Validando que el id sea 1
+17:16:28 INFO talentolab – Validando que el title exista
+17:16:28 INFO talentolab – Validando que el body exista
+17:16:28 INFO talentolab – Finalizando la peticion GET
+17:16:28 INFO talentolab – Iniciando la peticion PUT
+17:16:29 INFO talentolab – se actualizó la publicacion
+17:16:29 INFO talentolab – Valido que el status code sea 200
+17:16:29 INFO talentolab – Valido que el title sea 'Título actualizado'
+17:16:29 INFO talentolab – Valido que el body sea 'Contenido actualizado'
+17:16:29 INFO talentolab – Iniciando la peticion POST
+17:16:30 INFO talentolab – se creó la publicacion
+17:16:30 INFO talentolab – Valido que el status code sea 201
+17:16:30 INFO talentolab – Validando la estructura de los datos
+17:16:30 INFO talentolab – Valido que el title sea 'Mi primera vez creando una publicacion'
+17:16:30 INFO talentolab – Valido que el body sea 'estoy aprendiendo APIS CON PYTHON Y REQUESTS'
+17:16:30 INFO talentolab – Valido que el userId sea 1
+17:16:30 INFO talentolab – Iniciando la peticion DELETE
+17:16:31 INFO talentolab – se eliminó la publicacion
+17:16:31 INFO talentolab – Valido que el status code sea 200
+17:16:31 INFO talentolab – Validando que los datos sean un diccionario
